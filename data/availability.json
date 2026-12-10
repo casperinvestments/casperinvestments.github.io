@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-07",
+  "asOf": "2026-12-10",
   "source": "Casper Master Unit Calendar (derived)",
   "units": {
     "GW-1": {
@@ -19,8 +19,8 @@
       "nextOpenDate": null
     },
     "CH-428-3": {
-      "status": "Available from 2026-12-16",
-      "nextOpenDate": "2026-12-16"
+      "status": "Available from 2026-12-30",
+      "nextOpenDate": "2026-12-30"
     },
     "AU-A": {
       "status": "Available from 2027-02-01",
